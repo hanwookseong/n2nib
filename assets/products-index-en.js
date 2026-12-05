@@ -1,7 +1,7 @@
 /* Auto-generated EN product index — file:// compatible */
 window.PRODUCTS_INDEX_EN = {
   "generated_at": "2026-06-24",
-  "total": 87,
+  "total": 93,
   "products": [
     {
       "slug": "engineering-car",
@@ -2451,6 +2451,90 @@ window.PRODUCTS_INDEX_EN = {
       "meta_desc": "Autonomous vehicle liability insurance covers liability for accidents during the operation of autonomous vehicles arising from premises and operations, products, network activities or cyber attacks.",
       "keywords": [
         "Autonomous Vehicle Liability Insurance"
+      ]
+    },
+    {
+      "slug": "specialty-event-cancellation",
+      "url": "products/specialty-event-cancellation.html",
+      "title": "Event Cancellation (Contingency) Insurance",
+      "category": "specialty",
+      "category_label": "Specialty",
+      "en_code": "EVENT CANCELLATION · CONTINGENCY",
+      "insurer": "",
+      "lead": "Pays the organiser's irrecoverable costs or lost net revenue when an event is cancelled, postponed or curtailed for an agreed cause.",
+      "meta_desc": "Event cancellation (contingency) insurance pays the organiser's irrecoverable costs or lost revenue when a concert, festival, exhibition or sports event is cancelled, postponed or curtailed for an agreed cause such as adverse weather, non-appearance or venue unavailability.",
+      "keywords": [
+        "Event Cancellation (Contingency) Insurance"
+      ]
+    },
+    {
+      "slug": "specialty-weather",
+      "url": "products/specialty-weather.html",
+      "title": "Weather Insurance",
+      "category": "specialty",
+      "category_label": "Specialty",
+      "en_code": "WEATHER INSURANCE",
+      "insurer": "",
+      "lead": "Pays the revenue shortfall when an agreed weather condition is met at the agreed Korea Meteorological Administration (KMA) station.",
+      "meta_desc": "Weather insurance pays the shortfall between a business's reference revenue and actual revenue when an agreed weather condition (rainfall, temperature, yellow-dust warning, snowfall or solar irradiance) is met at the agreed weather station.",
+      "keywords": [
+        "Weather Insurance"
+      ]
+    },
+    {
+      "slug": "marine-hull",
+      "url": "products/marine-hull.html",
+      "title": "Hull & Machinery Insurance",
+      "category": "marine",
+      "category_label": "Marine",
+      "en_code": "HULL & MACHINERY",
+      "insurer": "",
+      "lead": "Covers the ship's hull, machinery and equipment against partial and total loss from maritime perils.",
+      "meta_desc": "Hull & machinery insurance covers a ship's hull, machinery and equipment against partial and total loss from maritime perils such as sinking, stranding, collision and fire. It is separate from protection & indemnity (P&I) cover.",
+      "keywords": [
+        "Hull & Machinery Insurance"
+      ]
+    },
+    {
+      "slug": "liability-epl",
+      "url": "products/liability-epl.html",
+      "title": "Employment Practices Liability (EPL) Insurance",
+      "category": "liability",
+      "category_label": "Liability",
+      "en_code": "EMPLOYMENT PRACTICES LIABILITY",
+      "insurer": "",
+      "lead": "Covers defence costs and damages for employment-related claims — wrongful dismissal, discrimination, harassment and retaliation.",
+      "meta_desc": "Employment practices liability (EPL) insurance covers defence costs and damages when employees or applicants bring claims against the company and its managers for wrongful dismissal, discrimination, workplace harassment or retaliation.",
+      "keywords": [
+        "Employment Practices Liability (EPL) Insurance"
+      ]
+    },
+    {
+      "slug": "liability-umbrella",
+      "url": "products/liability-umbrella.html",
+      "title": "Umbrella & Excess Liability Insurance",
+      "category": "liability",
+      "category_label": "Liability",
+      "en_code": "UMBRELLA / EXCESS LIABILITY",
+      "insurer": "",
+      "lead": "Adds limits above your primary liability policies (CGL, products, employer's liability) for large losses or contract requirements.",
+      "meta_desc": "Umbrella and excess liability insurance provides additional limits above primary liability policies such as CGL, products liability and employer's liability, for large losses or contractually required limits.",
+      "keywords": [
+        "Umbrella & Excess Liability Insurance"
+      ]
+    },
+    {
+      "slug": "liability-product-recall",
+      "url": "products/liability-product-recall.html",
+      "title": "Product Recall Insurance",
+      "category": "liability",
+      "category_label": "Liability",
+      "en_code": "PRODUCT RECALL",
+      "insurer": "",
+      "lead": "Covers recall costs — notification, transport, destruction and replacement — when products are defective or contaminated.",
+      "meta_desc": "Product recall insurance covers the costs of recalling defective or contaminated products — notification, transport, storage, destruction and replacement — and is separate from products liability insurance, which covers injured third parties.",
+      "keywords": [
+        "Product Recall Insurance"
       ]
     }
   ]
