@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-05-02",
-  "total": 127,
+  "total": 129,
   "products": [
     {
       "slug": "engineering-car",
@@ -3973,6 +3973,21 @@
       ]
     },
     {
+      "slug": "specialty-prize-indemnity",
+      "url": "products/specialty-prize-indemnity.html",
+      "title": "상금·경품보상보험(Prize Indemnity)",
+      "category": "specialty",
+      "category_label": "특종보험",
+      "en_code": "PRIZE INDEMNITY",
+      "insurer": "",
+      "lead": "판촉·스포츠·방송 이벤트에서 당첨 조건이 충족되어 지급해야 하는 상금·경품 가액을 보상하는 특종보험.",
+      "meta_desc": "상금·경품보상보험(Prize Indemnity)은 기업이 판촉·스포츠·방송 이벤트에서 약속한 당첨 조건이 충족되어 지급해야 하는 상금이나 경품 가액을 보상하는 특종보험입니다. 불확실한 고액 지급 위험을 확정된 보험료로 옮길 수 있습니다.",
+      "keywords": [
+        "상금·경품보상보험(Prize Indemnity)",
+        "PRIZE INDEMNITY"
+      ]
+    },
+    {
       "slug": "marine-hull",
       "url": "products/marine-hull.html",
       "title": "선박보험(선체보험)",
@@ -4006,6 +4021,21 @@
       ],
       "boost": [
         "고용관행배상책임보험(EPL)"
+      ]
+    },
+    {
+      "slug": "liability-life-sciences",
+      "url": "products/liability-life-sciences.html",
+      "title": "생명과학 배상책임보험",
+      "category": "liability",
+      "category_label": "배상보험",
+      "en_code": "LIFE SCIENCES LIABILITY",
+      "insurer": "",
+      "lead": "제약·바이오·의료기기·진단·CRO/CMO 기업의 제품 결함과 전문업무 과실로 인한 제3자 배상책임을 함께 검토하는 배상책임보험.",
+      "meta_desc": "생명과학 배상책임보험(Life Sciences Liability)은 제약·바이오·의료기기·진단·CRO/CMO 기업이 제품 결함이나 임상·자문·진단 등 전문업무 과실로 타인에게 입힌 손해의 법률상 배상책임을 보상하는 보험입니다.",
+      "keywords": [
+        "생명과학 배상책임보험",
+        "LIFE SCIENCES LIABILITY"
       ]
     },
     {

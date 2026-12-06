@@ -1,7 +1,7 @@
 /* Auto-generated EN product index — file:// compatible */
 window.PRODUCTS_INDEX_EN = {
   "generated_at": "2026-06-24",
-  "total": 93,
+  "total": 95,
   "products": [
     {
       "slug": "engineering-car",
@@ -2482,6 +2482,21 @@ window.PRODUCTS_INDEX_EN = {
       ]
     },
     {
+      "slug": "specialty-prize-indemnity",
+      "url": "products/specialty-prize-indemnity.html",
+      "title": "Prize Indemnity Insurance",
+      "category": "specialty",
+      "category_label": "Specialty",
+      "en_code": "PRIZE INDEMNITY",
+      "insurer": "",
+      "lead": "Covers the prize money or prize value a promoter must pay when a contest's winning condition is met.",
+      "meta_desc": "Prize indemnity insurance covers the prize money or prize value a company must pay when the winning condition of a promotional, sports or broadcast contest is met, turning an uncertain large payout into a fixed premium.",
+      "keywords": [
+        "Prize Indemnity Insurance",
+        "PRIZE INDEMNITY"
+      ]
+    },
+    {
       "slug": "marine-hull",
       "url": "products/marine-hull.html",
       "title": "Hull & Machinery Insurance",
@@ -2507,6 +2522,21 @@ window.PRODUCTS_INDEX_EN = {
       "meta_desc": "Employment practices liability (EPL) insurance covers defence costs and damages when employees or applicants bring claims against the company and its managers for wrongful dismissal, discrimination, workplace harassment or retaliation.",
       "keywords": [
         "Employment Practices Liability (EPL) Insurance"
+      ]
+    },
+    {
+      "slug": "liability-life-sciences",
+      "url": "products/liability-life-sciences.html",
+      "title": "Life Sciences Liability Insurance",
+      "category": "liability",
+      "category_label": "Liability",
+      "en_code": "LIFE SCIENCES LIABILITY",
+      "insurer": "",
+      "lead": "Combines products liability and professional services liability for pharma, biotech, medical device, diagnostics and CRO/CMO companies.",
+      "meta_desc": "Life sciences liability insurance covers the legal liability of pharmaceutical, biotech, medical device, diagnostics and CRO/CMO companies for third-party injury or damage caused by their products and for errors in professional services such as clinical support, testing and advice.",
+      "keywords": [
+        "Life Sciences Liability Insurance",
+        "LIFE SCIENCES LIABILITY"
       ]
     },
     {
