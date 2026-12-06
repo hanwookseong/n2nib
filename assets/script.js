@@ -231,7 +231,8 @@
     return href;
   }
   function n2nLangLinks(cls) {
-    return ['ko', 'en', 'ja'].filter(function (c) { return c !== LANG; }).map(function (code) {
+    /* 2026-12-06: JA 버튼 숨김(이용자 적음) — ja 페이지는 URL로 계속 접근 가능. 되돌리려면 && c !== 'ja' 삭제 */
+    return ['ko', 'en', 'ja'].filter(function (c) { return c !== LANG && c !== 'ja'; }).map(function (code) {
       var cfg = N2N_LANGS[code];
       return '<a class="' + cls + '" href="' + n2nLangTarget(code) + '" hreflang="' + code + '" lang="' + code + '" aria-label="' + cfg.aria + '">' + cfg.label + '</a>';
     }).join('');
@@ -253,8 +254,33 @@
         '<img src="' + logoSrc + '" alt="' + L('엔투엔보험중개','N2N Insurance Brokerage','N2N保険仲立人') + '">' +
       '</a>' +
       '<span class="msh-lang-group">' + n2nLangLinks('msh-lang') + '</span>' +
+      '<button type="button" class="msh-search-btn" aria-label="' + L('상품 검색','Search products','商品検索') + '" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="15.6" y1="15.6" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>' +
       '<a class="msh-cta" href="' + consultHref + '">' + L('상담신청','Consult','ご相談') + '</a>';
     document.body.insertBefore(header, document.body.firstChild);
+    /* 2026-12-06: 모바일 상품 검색 — 아이콘 탭 → 검색창 → 검색 페이지(search?q=)로 이동 */
+    var searchBar = document.createElement('form');
+    searchBar.className = 'msh-search-bar';
+    searchBar.setAttribute('role', 'search');
+    searchBar.action = BASE + 'search';
+    searchBar.method = 'get';
+    searchBar.innerHTML =
+      '<input type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="' + L('상품·키워드 검색 (예: 의료배상, 적하)','Search products (e.g. cyber, cargo)','商品・キーワード検索') + '" aria-label="' + L('상품 검색','Search products','商品検索') + '">' +
+      '<button type="submit">' + L('검색','Search','検索') + '</button>';
+    header.parentNode.insertBefore(searchBar, header.nextSibling);
+    var searchBtn = header.querySelector('.msh-search-btn');
+    if (searchBtn) {
+      searchBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        var open = !searchBar.classList.contains('is-open');
+        searchBar.classList.toggle('is-open', open);
+        searchBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (open) { var inp = searchBar.querySelector('input'); if (inp) inp.focus(); }
+      });
+    }
+    searchBar.addEventListener('submit', function (e) {
+      var inp = searchBar.querySelector('input');
+      if (!inp || !inp.value.trim()) { e.preventDefault(); if (inp) inp.focus(); }
+    });
     // 햄버거 클릭 → GNB 메뉴 직접 토글 (document outside-click 핸들러 우회)
     var newMenuBtn = header.querySelector('.msh-menu');
     if (newMenuBtn) {
@@ -333,7 +359,7 @@
         return href;
       }
       ['ko', 'en', 'ja'].forEach(function (code, i) {
-        if (code === LANG) return;
+        if (code === LANG || code === 'ja') return;  /* 2026-12-06: JA 숨김 */
         var cfg = LANGS[code];
         var langSw = document.createElement('a');
         langSw.className = 'gnb-lang-switch';

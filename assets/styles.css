@@ -5835,3 +5835,34 @@ html body .ins-btn--p{ background:#A8581F !important; border-color:#A8581F !impo
   .gnb > ul > li.is-open .depth2--mega .mega-footer-link { color: var(--accent, #A8581F) !important; font-weight: 700 !important; border-color: rgba(11, 40, 24, 0.10) !important; }
   .gnb > ul > li.is-open .depth2:not(.depth2--mega) li a { color: var(--ink, #0B2818) !important; }
 }
+
+/* ==== N2N-MOBILE-SEARCH (2026-12-06) — 모바일 헤더 검색 아이콘 + 펼침 검색창. 되돌리려면 이 블록 삭제 ==== */
+.msh-search-btn, .msh-search-bar { display: none; }
+@media (max-width: 780px) {
+  .mobile-sticky-header .msh-search-btn {
+    display: inline-flex !important; align-items: center; justify-content: center;
+    flex: 0 0 auto; width: 36px; height: 34px; padding: 0; margin: 0;
+    border: 1px solid #0B2818; border-radius: 6px; background: #fff; color: #0B2818;
+    cursor: pointer; -webkit-tap-highlight-color: transparent;
+  }
+  .mobile-sticky-header .msh-search-btn[aria-expanded="true"] { background: #0B2818; color: #fff; }
+  .msh-search-bar.is-open {
+    display: flex !important; gap: 8px; align-items: center;
+    position: fixed; top: 64px; left: 0; right: 0; z-index: 9998;
+    padding: 10px 12px; background: #fff; border-bottom: 1px solid rgba(11,40,24,.15);
+    box-shadow: 0 6px 16px rgba(11,40,24,.10);
+  }
+  .msh-search-bar input[type="search"] {
+    flex: 1 1 auto; min-width: 0; height: 42px; padding: 0 12px;
+    border: 1px solid rgba(11,40,24,.35); border-radius: 6px; background: #F7F4EE;
+    font-size: 16px; color: #0B2818;
+  }
+  .msh-search-bar button[type="submit"] {
+    flex: 0 0 auto; height: 42px; padding: 0 16px; border: 0; border-radius: 6px;
+    background: #0B2818; color: #fff; font-weight: 700; font-size: .95rem;
+  }
+}
+@media (max-width: 420px) {
+  .mobile-sticky-header .msh-search-btn { width: 32px; height: 30px; }
+}
+/* ==== END N2N-MOBILE-SEARCH ==== */
