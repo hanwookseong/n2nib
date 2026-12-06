@@ -1,7 +1,7 @@
 /* Auto-generated EN product index — file:// compatible */
 window.PRODUCTS_INDEX_EN = {
   "generated_at": "2026-06-24",
-  "total": 95,
+  "total": 100,
   "products": [
     {
       "slug": "engineering-car",
@@ -1203,7 +1203,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "PRIVATE ACADEMY LIABILITY INSURANCE",
       "insurer": "",
-      "lead": "Private academy liability insurance covering student and visitor injury and property loss at cram schools, arts and sports academies, reading rooms and study cafés, with no-fault on-site medical cover. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Private academy liability insurance covering student and visitor injury and property loss at cram schools, arts and sports academies, reading rooms and study cafés, with no-fault on-site medical cover. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Private academy liability insurance covering student and visitor injury and property loss at cram schools, arts and sports academies, reading rooms and study cafés, with no-fault on-site medical cover",
       "keywords": [
         "Academies with a high share of minor students",
@@ -1270,7 +1270,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "CARRIER'S CARGO LIABILITY INSURANCE",
       "insurer": "",
-      "lead": "Compulsory cover under the Trucking Transport Business Act for licensed commercial trucking operators. It compensates the shipper's loss from damage, theft or loss of cargo in transit, in the operator's name. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Compulsory cover under the Trucking Transport Business Act for licensed commercial trucking operators. It compensates the shipper's loss from damage, theft or loss of cargo in transit, in the operator's name. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Compulsory cover under the Trucking Transport Business Act for licensed commercial trucking operators. It compensates the shipper's loss from damage, theft or loss of cargo in transit, in the operator",
       "keywords": [
         "Carrier's Cargo Liability Insurance",
@@ -1304,7 +1304,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "CONSTRUCTION EQUIPMENT SAFETY INSURANCE",
       "insurer": "",
-      "lead": "A package that covers property loss to heavy equipment such as excavators, tower cranes and forklifts during operation (Section I), third-party liability (Section II) and operator injury (Section III). Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "A package that covers property loss to heavy equipment such as excavators, tower cranes and forklifts during operation (Section I), third-party liability (Section II) and operator injury (Section III). Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "A package that covers property loss to heavy equipment such as excavators, tower cranes and forklifts during operation (Section I), third-party liability (Section II) and operator injury (Section III)",
       "keywords": [
         "Commercial General Liability (CGL)",
@@ -1338,7 +1338,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "DAYCARE CENTRE LIABILITY INSURANCE (COMPULSORY)",
       "insurer": "",
-      "lead": "Compulsory daycare centre liability insurance under Korea's Infant Care Act, covering infant injury during care, school-vehicle accidents, meal food poisoning and facility defects. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Compulsory daycare centre liability insurance under Korea's Infant Care Act, covering infant injury during care, school-vehicle accidents, meal food poisoning and facility defects. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Compulsory daycare centre liability insurance under Korea's Infant Care Act, covering infant injury during care, school-vehicle accidents, meal food poisoning and facility defects. Compared across AIG",
       "keywords": [
         "Absence of periodic safety-inspection records",
@@ -1372,7 +1372,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "DISTRIBUTED ENERGY OPERATOR LIABILITY INSURANCE",
       "insurer": "",
-      "lead": "Compulsory cover under the Special Act on the Promotion of Distributed Energy for liability arising from accidents while operating ESS, solar, wind and small-scale cogeneration facilities. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Compulsory cover under the Special Act on the Promotion of Distributed Energy for liability arising from accidents while operating ESS, solar, wind and small-scale cogeneration facilities. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Compulsory cover under the Special Act on the Promotion of Distributed Energy for liability arising from accidents while operating ESS, solar, wind and small-scale cogeneration facilities. Compared ac",
       "keywords": [
         "Conditions & process",
@@ -1438,7 +1438,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "ELECTRICAL APPLIANCE SAFETY-INSPECTION BODY PROFESSIONAL LIA",
       "insurer": "",
-      "lead": "A professional-indemnity (E&O) product specialised for designated safety-inspection bodies (KOLAS, KTL, KETI) under the Electrical Appliances and Consumer Products Safety Control Act, covering liability from inspection or determination errors. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "A professional-indemnity (E&O) product specialised for designated safety-inspection bodies (KOLAS, KTL, KETI) under the Electrical Appliances and Consumer Products Safety Control Act, covering liability from inspection or determination errors. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "A professional-indemnity (E&O) product specialised for designated safety-inspection bodies (KOLAS, KTL, KETI) under the Electrical Appliances and Consumer Products Safety Control Act, covering liabili",
       "keywords": [
         "Carrying out certificate-issuance work",
@@ -1470,7 +1470,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "ELEVATOR ACCIDENT LIABILITY INSURANCE",
       "insurer": "",
-      "lead": "Compulsory elevator accident liability insurance under Korea's Elevator Safety Management Act, covering user death, injury and property damage from lift, escalator and mechanical-parking accidents. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Compulsory elevator accident liability insurance under Korea's Elevator Safety Management Act, covering user death, injury and property damage from lift, escalator and mechanical-parking accidents. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Compulsory elevator accident liability insurance under Korea's Elevator Safety Management Act, covering user death, injury and property damage from lift, escalator and mechanical-parking accidents. Co",
       "keywords": [
         "Commercial General Liability (CGL)",
@@ -1504,7 +1504,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "EV CHARGING FACILITY LIABILITY INSURANCE",
       "insurer": "",
-      "lead": "Statutory compulsory liability cover for EV charging operators — third-party loss from battery thermal runaway, electric shock and charging accidents. Strengthened by the Eco-Friendly Vehicle Act. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Statutory compulsory liability cover for EV charging operators — third-party loss from battery thermal runaway, electric shock and charging accidents. Strengthened by the Eco-Friendly Vehicle Act. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Statutory compulsory liability cover for EV charging operators — third-party loss from battery thermal runaway, electric shock and charging accidents. Strengthened by the Eco-Friendly Vehicle Act. Com",
       "keywords": [
         "A vehicle's own defect is the manufacturer's PL area",
@@ -1538,7 +1538,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "GAS ACCIDENT LIABILITY INSURANCE (COMPULSORY)",
       "insurer": "",
-      "lead": "Compulsory gas accident liability insurance under Korea's LPG, City Gas and High-Pressure Gas Acts, covering third-party injury and property damage from gas leaks, explosions and fires. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Compulsory gas accident liability insurance under Korea's LPG, City Gas and High-Pressure Gas Acts, covering third-party injury and property damage from gas leaks, explosions and fires. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Compulsory gas accident liability insurance under Korea's LPG, City Gas and High-Pressure Gas Acts, covering third-party injury and property damage from gas leaks, explosions and fires. Compared acros",
       "keywords": [
         "Apartment-block gas facilities",
@@ -1572,7 +1572,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "MULTI-USE ESTABLISHMENT FIRE LIABILITY INSURANCE (COMPULSORY",
       "insurer": "",
-      "lead": "Compulsory multi-use establishment fire liability insurance under Korea's Special Act, covering customer injury and property damage from fire or explosion at restaurants, karaoke, PC rooms, saunas and 23 business types. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Compulsory multi-use establishment fire liability insurance under Korea's Special Act, covering customer injury and property damage from fire or explosion at restaurants, karaoke, PC rooms, saunas and 23 business types. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Compulsory multi-use establishment fire liability insurance under Korea's Special Act, covering customer injury and property damage from fire or explosion at restaurants, karaoke, PC rooms, saunas and",
       "keywords": [
         "23 business types required to insure",
@@ -1606,7 +1606,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "OUTDOOR ADVERTISING LIABILITY INSURANCE",
       "insurer": "",
-      "lead": "Compulsory liability cover under the Outdoor Advertisements Act for installers and managers of signs, display boards and banners — falling, collapse and electrical accidents. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Compulsory liability cover under the Outdoor Advertisements Act for installers and managers of signs, display boards and banners — falling, collapse and electrical accidents. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Compulsory liability cover under the Outdoor Advertisements Act for installers and managers of signs, display boards and banners — falling, collapse and electrical accidents. Compared across AIG, Chub",
       "keywords": [
         "Carrying out sign installation or removal work",
@@ -1674,7 +1674,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "CHILDREN'S PLAYGROUND FACILITY LIABILITY INSURANCE",
       "insurer": "",
-      "lead": "Compulsory children's playground facility liability insurance under Korea's Children's Playground Facility Safety Management Act, covering child injury from falls, entrapment and equipment defects at kids' cafés, apartment playgrounds and school grounds. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Compulsory children's playground facility liability insurance under Korea's Children's Playground Facility Safety Management Act, covering child injury from falls, entrapment and equipment defects at kids' cafés, apartment playgrounds and school grounds. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Compulsory children's playground facility liability insurance under Korea's Children's Playground Facility Safety Management Act, covering child injury from falls, entrapment and equipment defects at ",
       "keywords": [
         "Children's Playground Facility Liability Insurance",
@@ -1708,7 +1708,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "EXCURSION SHIP & FERRY OPERATOR LIABILITY INSURANCE",
       "insurer": "",
-      "lead": "Compulsory liability cover under the Excursion Ship and Ferry Business Act for operators of fishing boats, sightseeing boats and ferries against passenger-accident liability. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Compulsory liability cover under the Excursion Ship and Ferry Business Act for operators of fishing boats, sightseeing boats and ferries against passenger-accident liability. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Compulsory liability cover under the Excursion Ship and Ferry Business Act for operators of fishing boats, sightseeing boats and ferries against passenger-accident liability. Compared across AIG, Chub",
       "keywords": [
         "Accidents with life jackets not distributed or worn",
@@ -1742,7 +1742,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "SPORTS FACILITY OPERATOR LIABILITY INSURANCE",
       "insurer": "",
-      "lead": "Sports facility operator liability insurance under Korea's Installation and Use of Sports Facilities Act, covering user injury and property loss at gyms, golf ranges, pools and pitches. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Sports facility operator liability insurance under Korea's Installation and Use of Sports Facilities Act, covering user injury and property loss at gyms, golf ranges, pools and pitches. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Sports facility operator liability insurance under Korea's Installation and Use of Sports Facilities Act, covering user injury and property loss at gyms, golf ranges, pools and pitches. Compared acros",
       "keywords": [
         "Commercial General Liability (CGL)",
@@ -1776,7 +1776,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "TENANT FIRE LIABILITY INSURANCE",
       "insurer": "",
-      "lead": "Cover for the liability a tenant bears to the landlord and neighbours for a fire in a leased shop, office or factory — relieving the proof burden under Articles 390 and 623 of the Civil Act. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Cover for the liability a tenant bears to the landlord and neighbours for a fire in a leased shop, office or factory — relieving the proof burden under Articles 390 and 623 of the Civil Act. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Cover for the liability a tenant bears to the landlord and neighbours for a fire in a leased shop, office or factory — relieving the proof burden under Articles 390 and 623 of the Civil Act. Compared ",
       "keywords": [
         "Commercial / Premises (CGL)",
@@ -1810,7 +1810,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Liability",
       "en_code": "SOCIAL WELFARE FACILITY LIABILITY INSURANCE",
       "insurer": "",
-      "lead": "Social welfare facility liability insurance covering resident falls, pressure ulcers, swallowing-disorder emergencies and professional negligence by social and care workers at nursing facilities, group homes and home-care services. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Social welfare facility liability insurance covering resident falls, pressure ulcers, swallowing-disorder emergencies and professional negligence by social and care workers at nursing facilities, group homes and home-care services. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Social welfare facility liability insurance covering resident falls, pressure ulcers, swallowing-disorder emergencies and professional negligence by social and care workers at nursing facilities, grou",
       "keywords": [
         "Commercial General Liability (CGL)",
@@ -1844,7 +1844,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Marine",
       "en_code": "MARINE CARGO INSURANCE (IMPORT/EXPORT)",
       "insurer": "",
-      "lead": "A marine insurance covering loss/damage to import/export cargo during sea, air and multimodal transport — designed by the ICC(A)/(B)/(C) cover split, with 24-hour online enrolment at cargoinsu.com. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "A marine insurance covering loss/damage to import/export cargo during sea, air and multimodal transport — designed by the ICC(A)/(B)/(C) cover split, with 24-hour online enrolment at cargoinsu.com. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "A marine insurance covering loss/damage to import/export cargo during sea, air and multimodal transport — designed by the ICC(A)/(B)/(C) cover split, with 24-hour online enrolment at cargoinsu.com. Co",
       "keywords": [
         "Additional clauses",
@@ -1912,7 +1912,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Property",
       "en_code": "GLASS INSURANCE",
       "insurer": "",
-      "lead": "Cover for the accidental breakage of large glass — exterior walls, show windows, façades, entrance doors — beyond the glass-cover limit of fire and property insurance. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Cover for the accidental breakage of large glass — exterior walls, show windows, façades, entrance doors — beyond the glass-cover limit of fire and property insurance. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Cover for the accidental breakage of large glass — exterior walls, show windows, façades, entrance doors — beyond the glass-cover limit of fire and property insurance. Compared across AIG, Chubb, DB, ",
       "keywords": [
         "Breakage during construction is the CAR area",
@@ -1946,8 +1946,8 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Property",
       "en_code": "HYUNDAI ENTERPRISE PLUS INSURANCE",
       "insurer": "",
-      "lead": "Hyundai's corporate all-in-one insurance holding property, machinery, BI, liability and Cyber Plus in a single policy — a standard mid-enterprise package. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
-      "meta_desc": "Hyundai's corporate all-in-one insurance holding property, machinery, BI, liability and Cyber Plus in a single policy — a standard mid-enterprise package. Compared across AIG, Chubb, DB, KB, Meritz an",
+      "lead": "Hyundai's corporate all-in-one insurance holding property, machinery, BI, liability and Cyber Plus in a single policy — a standard mid-enterprise package. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
+      "meta_desc": "Hyundai's corporate all-in-one insurance holding property, machinery, BI, liability and Cyber Plus in a single policy — a standard mid-enterprise package. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "keywords": [
         "Chubb Master Package",
         "Conditions & process",
@@ -1980,7 +1980,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Property",
       "en_code": "LIVESTOCK COMPREHENSIVE INSURANCE",
       "insurer": "",
-      "lead": "Cover for the death, disease, fire and storm-flood loss of livestock and horses at farms, integrating government policy-type and private insurance. Equine endorsement for racehorses and riding horses. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Cover for the death, disease, fire and storm-flood loss of livestock and horses at farms, integrating government policy-type and private insurance. Equine endorsement for racehorses and riding horses. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Cover for the death, disease, fire and storm-flood loss of livestock and horses at farms, integrating government policy-type and private insurance. Equine endorsement for racehorses and riding horses.",
       "keywords": [
         "Climate-sensitive rearing",
@@ -2014,7 +2014,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Property",
       "en_code": "ONE KB CORPORATE INSURANCE",
       "insurer": "",
-      "lead": "KB's comprehensive corporate insurance integrating fire (Section 1), machinery (Section 2) and liability (Section 3) plus cyber, epidemic and bodily-injury endorsements in one policy. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "KB's comprehensive corporate insurance integrating fire (Section 1), machinery (Section 2) and liability (Section 3) plus cyber, epidemic and bodily-injury endorsements in one policy. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "KB's comprehensive corporate insurance integrating fire (Section 1), machinery (Section 2) and liability (Section 3) plus cyber, epidemic and bodily-injury endorsements in one policy. Compared across ",
       "keywords": [
         "Conditions & process",
@@ -2048,7 +2048,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Property",
       "en_code": "RESIDENTIAL FIRE INSURANCE",
       "insurer": "",
-      "lead": "Comprehensive cover for residential buildings — fire, explosion, lightning, storm-flood and theft. Compulsory for special buildings such as apartments of 16 storeys or more under the Fire Insurance Act. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Comprehensive cover for residential buildings — fire, explosion, lightning, storm-flood and theft. Compulsory for special buildings such as apartments of 16 storeys or more under the Fire Insurance Act. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Comprehensive cover for residential buildings — fire, explosion, lightning, storm-flood and theft. Compulsory for special buildings such as apartments of 16 storeys or more under the Fire Insurance Ac",
       "keywords": [
         "Apartments (under 16 storeys)",
@@ -2150,7 +2150,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Property",
       "en_code": "TEMPLE COMPREHENSIVE INSURANCE",
       "insurer": "",
-      "lead": "A dedicated temple package developed by DB, integrating fire, storm-flood, theft, facility liability and worker injury for traditional wooden-architecture temples — with agreed value for cultural property. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "A dedicated temple package developed by DB, integrating fire, storm-flood, theft, facility liability and worker injury for traditional wooden-architecture temples — with agreed value for cultural property. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "A dedicated temple package developed by DB, integrating fire, storm-flood, theft, facility liability and worker injury for traditional wooden-architecture temples — with agreed value for cultural prop",
       "keywords": [
         "A separate limit for designated cultural property",
@@ -2184,7 +2184,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Property",
       "en_code": "TITLE INSURANCE",
       "insurer": "",
-      "lead": "A dedicated rights cover for the economic loss of a buyer, mortgagee or tenant from a title defect discovered after a real-estate transaction — ownership dispute, forgery, prior claim. A Korean version of US/Japanese title insurance. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "A dedicated rights cover for the economic loss of a buyer, mortgagee or tenant from a title defect discovered after a real-estate transaction — ownership dispute, forgery, prior claim. A Korean version of US/Japanese title insurance. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "A dedicated rights cover for the economic loss of a buyer, mortgagee or tenant from a title defect discovered after a real-estate transaction — ownership dispute, forgery, prior claim. A Korean versio",
       "keywords": [
         "Automatic termination on transfer of ownership",
@@ -2218,7 +2218,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Specialty",
       "en_code": "HOLE-IN-ONE INSURANCE",
       "insurer": "",
-      "lead": "A specialty insurance covering the customary celebration costs, gifts and round costs on a hole-in-one or albatross during a golf round, for individuals and groups. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "A specialty insurance covering the customary celebration costs, gifts and round costs on a hole-in-one or albatross during a golf round, for individuals and groups. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "A specialty insurance covering the customary celebration costs, gifts and round costs on a hole-in-one or albatross during a golf round, for individuals and groups. Compared across AIG, Chubb, DB, KB,",
       "keywords": [
         "Amateur-tournament participants",
@@ -2252,7 +2252,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Specialty",
       "en_code": "WATER LEISURE INSURANCE",
       "insurer": "",
-      "lead": "Compulsory insurance under the Water Leisure Safety Act for owners and operators of powered water-leisure craft — a registration prerequisite covering water accidents such as falls, capsizing, drowning and collision. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Compulsory insurance under the Water Leisure Safety Act for owners and operators of powered water-leisure craft — a registration prerequisite covering water accidents such as falls, capsizing, drowning and collision. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Compulsory insurance under the Water Leisure Safety Act for owners and operators of powered water-leisure craft — a registration prerequisite covering water accidents such as falls, capsizing, drownin",
       "keywords": [
         "Commercial General Liability (CGL)",
@@ -2286,7 +2286,7 @@ window.PRODUCTS_INDEX_EN = {
       "category_label": "Workers' Accident",
       "en_code": "VOCATIONAL TRAINEE ACCIDENT INSURANCE",
       "insurer": "",
-      "lead": "Cover for accidents to trainees of a vocational-training institution, university or company programme during training — targeting non-worker trainees outside industrial-accident insurance. Compared across AIG, Chubb, DB, KB, Meritz and Hyundai.",
+      "lead": "Cover for accidents to trainees of a vocational-training institution, university or company programme during training — targeting non-worker trainees outside industrial-accident insurance. Compared across Chubb, Samsung, DB, AIG, Hyundai, KB and Meritz.",
       "meta_desc": "Cover for accidents to trainees of a vocational-training institution, university or company programme during training — targeting non-worker trainees outside industrial-accident insurance. Compared ac",
       "keywords": [
         "Check whether off-site / field practice is included",
@@ -2497,6 +2497,36 @@ window.PRODUCTS_INDEX_EN = {
       ]
     },
     {
+      "slug": "specialty-wni",
+      "url": "products/specialty-wni.html",
+      "title": "Warranty & Indemnity (W&I) Insurance",
+      "category": "specialty",
+      "category_label": "Specialty",
+      "en_code": "WARRANTY & INDEMNITY",
+      "insurer": "",
+      "lead": "Covers the buyer's loss when the seller's representations and warranties in an M&A agreement prove untrue.",
+      "meta_desc": "Warranty and indemnity (W&I) insurance covers a buyer's loss when the seller's representations and warranties in a share or asset purchase agreement prove untrue, shifting the claim from the seller to the insurer. Buy-side policies are the norm.",
+      "keywords": [
+        "Warranty & Indemnity (W&I) Insurance",
+        "WARRANTY & INDEMNITY"
+      ]
+    },
+    {
+      "slug": "specialty-money-securities",
+      "url": "products/specialty-money-securities.html",
+      "title": "Money & Securities Insurance",
+      "category": "specialty",
+      "category_label": "Specialty",
+      "en_code": "MONEY & SECURITIES",
+      "insurer": "",
+      "lead": "Covers loss of cash, cheques and securities on premises or in transit through robbery, theft or other accidental loss.",
+      "meta_desc": "Money and securities insurance covers loss of cash, cheques and securities kept on business premises or in a safe, or carried in transit, through robbery, burglary, theft or other accidental loss.",
+      "keywords": [
+        "Money & Securities Insurance",
+        "MONEY & SECURITIES"
+      ]
+    },
+    {
       "slug": "marine-hull",
       "url": "products/marine-hull.html",
       "title": "Hull & Machinery Insurance",
@@ -2508,6 +2538,36 @@ window.PRODUCTS_INDEX_EN = {
       "meta_desc": "Hull & machinery insurance covers a ship's hull, machinery and equipment against partial and total loss from maritime perils such as sinking, stranding, collision and fire. It is separate from protection & indemnity (P&I) cover.",
       "keywords": [
         "Hull & Machinery Insurance"
+      ]
+    },
+    {
+      "slug": "marine-aviation",
+      "url": "products/marine-aviation.html",
+      "title": "Aviation Insurance",
+      "category": "marine",
+      "category_label": "Marine",
+      "en_code": "AVIATION",
+      "insurer": "",
+      "lead": "Covers aircraft hull damage, passenger and third-party liability, and the liability of airport, ground handling and refuelling businesses.",
+      "meta_desc": "Aviation insurance covers aircraft hull damage and the legal liability arising from aircraft operations to passengers and third parties, as well as the liability of airport operators, ground handlers and aviation refuelling businesses. Drones are covered separately.",
+      "keywords": [
+        "Aviation Insurance",
+        "AVIATION"
+      ]
+    },
+    {
+      "slug": "marine-terminal",
+      "url": "products/marine-terminal.html",
+      "title": "Marine Terminal Operator's Liability Insurance",
+      "category": "marine",
+      "category_label": "Marine",
+      "en_code": "MARINE TERMINAL OPERATOR",
+      "insurer": "",
+      "lead": "Covers a terminal operator's liability for cargo, vessels and third parties during handling and storage.",
+      "meta_desc": "Marine terminal operator's liability insurance covers a port terminal operator's legal and contractual liability for loss of or damage to cargo in its care, damage to vessels and third-party injury or damage arising from terminal handling and storage.",
+      "keywords": [
+        "Marine Terminal Operator's Liability Insurance",
+        "MARINE TERMINAL OPERATOR"
       ]
     },
     {
@@ -2537,6 +2597,21 @@ window.PRODUCTS_INDEX_EN = {
       "keywords": [
         "Life Sciences Liability Insurance",
         "LIFE SCIENCES LIABILITY"
+      ]
+    },
+    {
+      "slug": "liability-media",
+      "url": "products/liability-media.html",
+      "title": "Media Liability & Production Insurance",
+      "category": "liability",
+      "category_label": "Liability",
+      "en_code": "MEDIA LIABILITY · PRODUCTION",
+      "insurer": "",
+      "lead": "Covers defamation, privacy and IP infringement claims arising from content, and losses during production.",
+      "meta_desc": "Media liability insurance covers claims for defamation, invasion of privacy and copyright or trademark infringement arising from broadcast, published, advertising or digital content. Production insurance covers equipment loss and extra costs during filming.",
+      "keywords": [
+        "Media Liability & Production Insurance",
+        "MEDIA LIABILITY · PRODUCTION"
       ]
     },
     {

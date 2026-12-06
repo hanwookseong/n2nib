@@ -1,7 +1,7 @@
 /* Auto-generated from products-index.json — file:// 호환을 위한 JS 변환 */
 window.PRODUCTS_INDEX = {
   "generated_at": "2026-05-02",
-  "total": 129,
+  "total": 134,
   "products": [
     {
       "slug": "engineering-car",
@@ -3989,6 +3989,36 @@ window.PRODUCTS_INDEX = {
       ]
     },
     {
+      "slug": "specialty-wni",
+      "url": "products/specialty-wni.html",
+      "title": "M&A 진술보장보험(W&I)",
+      "category": "specialty",
+      "category_label": "특종보험",
+      "en_code": "WARRANTY & INDEMNITY",
+      "insurer": "",
+      "lead": "주식·자산 매매계약에서 매도인의 진술·보장이 사실과 달라 생긴 매수인의 손해를 보상하는 M&A 거래 보험.",
+      "meta_desc": "M&A 진술보장보험(Warranty & Indemnity, W&I)은 주식·자산 매매계약에서 매도인이 한 진술·보장(Representations & Warranties)이 사실과 달라 매수인이 입은 손해를 보상하는 보험입니다. 매수인용 계약이 일반적입니다.",
+      "keywords": [
+        "M&A 진술보장보험(W&I)",
+        "WARRANTY & INDEMNITY"
+      ]
+    },
+    {
+      "slug": "specialty-money-securities",
+      "url": "products/specialty-money-securities.html",
+      "title": "현금·유가증권보험(Money & Securities)",
+      "category": "specialty",
+      "category_label": "특종보험",
+      "en_code": "MONEY & SECURITIES",
+      "insurer": "",
+      "lead": "사업장 보관 중이거나 운송 중인 현금·수표·유가증권이 강도·절도 등 우연한 사고로 도난·멸실될 때 보상하는 보험.",
+      "meta_desc": "현금·유가증권보험(Money & Securities)은 사업장 금고·영업소 안에 보관 중이거나 운송 중인 현금·수표·유가증권이 강도·절도·화재 등 우연한 사고로 도난·멸실될 때 손해를 보상하는 보험입니다.",
+      "keywords": [
+        "현금·유가증권보험(Money & Securities)",
+        "MONEY & SECURITIES"
+      ]
+    },
+    {
       "slug": "marine-hull",
       "url": "products/marine-hull.html",
       "title": "선박보험(선체보험)",
@@ -4004,6 +4034,36 @@ window.PRODUCTS_INDEX = {
       ],
       "boost": [
         "선박보험(선체보험)"
+      ]
+    },
+    {
+      "slug": "marine-aviation",
+      "url": "products/marine-aviation.html",
+      "title": "항공보험(Aviation)",
+      "category": "marine",
+      "category_label": "해상보험",
+      "en_code": "AVIATION",
+      "insurer": "",
+      "lead": "항공기 기체 손해와 운항 중 승객·제3자 배상책임, 공항 운영·지상조업·급유 사업자의 배상책임을 보상하는 보험군.",
+      "meta_desc": "항공보험(Aviation)은 항공기 기체 손해와 항공기 운항으로 승객·제3자에게 입힌 배상책임, 공항 운영자·지상조업·급유 사업자의 배상책임 등을 보상하는 보험군입니다. 드론은 별도 상품으로 다룹니다.",
+      "keywords": [
+        "항공보험(Aviation)",
+        "AVIATION"
+      ]
+    },
+    {
+      "slug": "marine-terminal",
+      "url": "products/marine-terminal.html",
+      "title": "항만터미널운영자 배상책임보험",
+      "category": "marine",
+      "category_label": "해상보험",
+      "en_code": "MARINE TERMINAL OPERATOR",
+      "insurer": "",
+      "lead": "항만 터미널의 하역·보관 업무 중 화물·선박·제3자에게 입힌 손해의 배상책임을 보상하는 보험.",
+      "meta_desc": "항만터미널운영자 배상책임보험(Marine Terminal Operator's Liability)은 항만 터미널 운영·하역·보관 업무 중 화주 화물, 선박, 제3자에게 입힌 손해에 대해 터미널 운영자가 지는 법률상·계약상 배상책임을 보상하는 보험입니다.",
+      "keywords": [
+        "항만터미널운영자 배상책임보험",
+        "MARINE TERMINAL OPERATOR"
       ]
     },
     {
@@ -4037,6 +4097,21 @@ window.PRODUCTS_INDEX = {
       "keywords": [
         "생명과학 배상책임보험",
         "LIFE SCIENCES LIABILITY"
+      ]
+    },
+    {
+      "slug": "liability-media",
+      "url": "products/liability-media.html",
+      "title": "미디어 배상책임·영상제작보험",
+      "category": "liability",
+      "category_label": "배상보험",
+      "en_code": "MEDIA LIABILITY · PRODUCTION",
+      "insurer": "",
+      "lead": "콘텐츠로 인한 명예훼손·사생활 침해·저작권 침해 배상책임과, 영상 제작 과정의 손해를 다루는 미디어 보험.",
+      "meta_desc": "미디어 배상책임보험은 방송·출판·광고·디지털 콘텐츠로 명예훼손, 사생활 침해, 저작권·상표권 침해 등이 생겨 제기된 손해배상청구를 보상하는 보험입니다. 영상제작보험은 촬영 장비·제작비 손해를 다룹니다.",
+      "keywords": [
+        "미디어 배상책임·영상제작보험",
+        "MEDIA LIABILITY · PRODUCTION"
       ]
     },
     {

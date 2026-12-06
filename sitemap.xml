@@ -2016,4 +2016,84 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/specialty-prize-indemnity"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/specialty-prize-indemnity"/>
   </url>
+  <url>
+    <loc>https://n2nib.com/products/marine-aviation</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/products/marine-aviation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/marine-aviation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/marine-aviation"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n2nib.com/en/products/marine-aviation</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/products/marine-aviation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/marine-aviation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/marine-aviation"/>
+  </url>
+  <url>
+    <loc>https://n2nib.com/products/marine-terminal</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/products/marine-terminal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/marine-terminal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/marine-terminal"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n2nib.com/en/products/marine-terminal</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/products/marine-terminal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/marine-terminal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/marine-terminal"/>
+  </url>
+  <url>
+    <loc>https://n2nib.com/products/liability-media</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/products/liability-media"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/liability-media"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/liability-media"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n2nib.com/en/products/liability-media</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/products/liability-media"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/liability-media"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/liability-media"/>
+  </url>
+  <url>
+    <loc>https://n2nib.com/products/specialty-wni</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/products/specialty-wni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/specialty-wni"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/specialty-wni"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n2nib.com/en/products/specialty-wni</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/products/specialty-wni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/specialty-wni"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/specialty-wni"/>
+  </url>
+  <url>
+    <loc>https://n2nib.com/products/specialty-money-securities</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/products/specialty-money-securities"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/specialty-money-securities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/specialty-money-securities"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n2nib.com/en/products/specialty-money-securities</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/products/specialty-money-securities"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/specialty-money-securities"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/specialty-money-securities"/>
+  </url>
 </urlset>
