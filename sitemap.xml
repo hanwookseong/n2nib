@@ -1561,21 +1561,51 @@
   </url>
   <url>
     <loc>https://n2nib.com/guide-us-retail-vendor-insurance</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/guide-us-retail-vendor-insurance"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/guide-us-retail-vendor-insurance"/>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n2nib.com/en/guide-us-retail-vendor-insurance</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/guide-us-retail-vendor-insurance"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/guide-us-retail-vendor-insurance"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://n2nib.com/guide-english-cgl</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/guide-english-cgl"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/guide-english-cgl"/>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://n2nib.com/en/guide-english-cgl</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/guide-english-cgl"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/guide-english-cgl"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://n2nib.com/guide-tour-guide-liability</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/guide-tour-guide-liability"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/guide-tour-guide-liability"/>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n2nib.com/en/guide-tour-guide-liability</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/guide-tour-guide-liability"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/guide-tour-guide-liability"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://n2nib.com/guide-exhibition-liability</loc>
