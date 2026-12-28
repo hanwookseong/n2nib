@@ -1020,7 +1020,7 @@
   </url>
   <url>
     <loc>https://n2nib.com/insights/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1626,6 +1626,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://n2nib.com/insights/case-electrical-contractor-mandatory-liability</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://n2nib.com/insights/case-overseas-field-work-cgl-el</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -1867,7 +1873,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://n2nib.com/products/liability-electrical-contractor"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://n2nib.com/en/products/liability-electrical-contractor"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://n2nib.com/products/liability-electrical-contractor"/>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
