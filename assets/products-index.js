@@ -1,7 +1,7 @@
 /* Auto-generated from products-index.json — file:// 호환을 위한 JS 변환 */
 window.PRODUCTS_INDEX = {
   "generated_at": "2026-05-02",
-  "total": 137,
+  "total": 138,
   "products": [
     {
       "slug": "engineering-car",
@@ -4184,6 +4184,27 @@ window.PRODUCTS_INDEX = {
       ],
       "boost": [
         "법인 해외출장자보험"
+      ]
+    },
+    {
+      "slug": "travel-expat",
+      "url": "products/travel-expat.html",
+      "title": "해외주재원·장기체류보험",
+      "category": "third-sector",
+      "category_label": "제3보험(상해·질병)",
+      "en_code": "EXPATRIATE",
+      "insurer": "",
+      "lead": "해외 주재원·파견 임직원과 동반 가족의 체류 중 상해·질병, 해외 의료비, 구조송환을 보장.",
+      "meta_desc": "해외주재원·장기체류보험은 해외에 장기간 체류하는 주재원·파견 임직원과 동반 가족의 체류 중 상해·질병, 해외 의료비, 구조송환 등을 보장하는 보험입니다. 보험료는 보험회사 인수심사 후 확정됩니다.",
+      "keywords": [
+        "해외주재원보험",
+        "해외장기체류보험",
+        "글로벌케어보험",
+        "주재원 상해"
+      ],
+      "boost": [
+        "해외주재원보험",
+        "해외장기체류보험"
       ]
     },
     {
