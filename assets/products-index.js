@@ -1,7 +1,7 @@
 /* Auto-generated from products-index.json — file:// 호환을 위한 JS 변환 */
 window.PRODUCTS_INDEX = {
   "generated_at": "2026-05-02",
-  "total": 134,
+  "total": 137,
   "products": [
     {
       "slug": "engineering-car",
@@ -4148,6 +4148,63 @@ window.PRODUCTS_INDEX = {
       ],
       "boost": [
         "리콜보험(제품회수비용보험)"
+      ]
+    },
+    {
+      "slug": "accident-group",
+      "url": "products/accident-group.html",
+      "title": "단체상해보험",
+      "category": "third-sector",
+      "category_label": "제3보험(상해·질병)",
+      "en_code": "GROUP PA",
+      "insurer": "",
+      "lead": "회사·단체가 계약자가 되어 임직원·구성원 본인의 상해사망·후유장해와 선택 담보(질병·진단·수술·입원·단체 실손)를 일괄 보장.",
+      "meta_desc": "단체상해보험은 회사·법정단체·규약단체가 계약자가 되어 구성원의 상해사망·후유장해와 선택한 질병·의료비·입원 등 담보를 일괄 보장하는 보험입니다. 보험료는 보험회사 인수심사 후 확정됩니다.",
+      "keywords": [
+        "단체상해보험",
+        "GROUP PA"
+      ],
+      "boost": [
+        "단체상해보험"
+      ]
+    },
+    {
+      "slug": "travel-business",
+      "url": "products/travel-business.html",
+      "title": "법인 해외출장자보험",
+      "category": "third-sector",
+      "category_label": "제3보험(상해·질병)",
+      "en_code": "BUSINESS TRAVEL",
+      "insurer": "",
+      "lead": "해외출장 임직원의 상해·질병·해외 의료비와 구조송환·배상책임 등을 포괄계약으로 묶어 출장 건별 통지로 보장.",
+      "meta_desc": "법인 해외출장자보험은 해외여행보험에 단체계약·포괄계약 특약을 붙여, 출장 임직원의 상해·질병·해외의료비와 구조송환·배상책임 등을 출장 건별 통지 방식으로 보장하는 보험입니다.",
+      "keywords": [
+        "법인 해외출장자보험",
+        "BUSINESS TRAVEL"
+      ],
+      "boost": [
+        "법인 해외출장자보험"
+      ]
+    },
+    {
+      "slug": "accident-overseas-high-risk",
+      "url": "products/accident-overseas-high-risk.html",
+      "title": "전쟁·테러·위험지역 상해보험",
+      "category": "third-sector",
+      "category_label": "제3보험(상해·질병)",
+      "en_code": "WAR & TERRORISM PA",
+      "insurer": "",
+      "lead": "분쟁·위험지역에 파견하는 임직원 본인의 전쟁·테러 상해와 납치·억류 위험을 약관과 특약에 따라 보장.",
+      "meta_desc": "전쟁·테러·위험지역 상해보험은 분쟁·위험지역에 파견하는 임직원의 전쟁·테러 상해, 납치·억류 비용 등을 약관과 특약에 따라 보장하는 단체 상해보험입니다. 보험료는 보험회사 인수심사 후 확정됩니다.",
+      "keywords": [
+        "전쟁테러상해보험",
+        "위험지역신변안전보험",
+        "전쟁보험",
+        "해외 위험지역 파견"
+      ],
+      "boost": [
+        "전쟁테러상해보험",
+        "위험지역신변안전보험"
       ]
     }
   ]
