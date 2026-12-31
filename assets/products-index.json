@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-05-02",
-  "total": 142,
+  "total": 143,
   "products": [
     {
       "slug": "engineering-car",
@@ -4228,9 +4228,28 @@
       ]
     },
     {
+      "slug": "group-insurance-check",
+      "url": "group-insurance-check.html",
+      "title": "회사 단체보험 비교진단 — 빠진 담보 확인",
+      "category": "guide",
+      "category_label": "가이드",
+      "en_code": "",
+      "insurer": "",
+      "lead": "회사 단체보험에 빠진 담보가 있는지 확인하는 무료 비교진단입니다. 직무 유형과 현재 담보를 고르면 공공기관 453곳의 담보 포함률과 비교해 보여드립니다.",
+      "meta_desc": "회사 단체보험에 빠진 담보가 있는지 확인하는 무료 비교진단입니다. 직무 유형과 현재 담보를 고르면 공공기관 453곳의 담보 포함률과 비교해 보여드립니다.",
+      "keywords": [
+        "회사 단체보험",
+        "기업 단체보험",
+        "법인 단체보험",
+        "단체보험 비교",
+        "단체보험 진단",
+        "단체상해보험"
+      ]
+    },
+    {
       "slug": "guide-group-accident-design",
       "url": "guide-group-accident-design.html",
-      "title": "직원 단체보험 담보 — 공공기관 1,882건 분석",
+      "title": "회사 단체보험 담보 — 공공기관 1,882건 분석",
       "category": "guide",
       "category_label": "가이드",
       "en_code": "",
@@ -4293,7 +4312,7 @@
     {
       "slug": "guide-business-trip-insurance",
       "url": "guide-business-trip-insurance.html",
-      "title": "해외출장 보험 — 출장자보험·산재·해외근재 차이",
+      "title": "출장자보험·산재·해외근재 차이 — 해외출장 직원",
       "category": "guide",
       "category_label": "가이드",
       "en_code": "",
