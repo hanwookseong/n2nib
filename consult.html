@@ -475,7 +475,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <option>복수 상품 동시 견적</option>
             <option>잘 모르겠음 / 컨설팅 희망</option>
           </select>
-          <div class="hint">※ 제3보험(단체상해·해외출장자보험 등)은 보험회사별 취급 범위 확인 중입니다. 상담 후 가능 여부를 안내드립니다.</div>
+          <div class="hint">※ 단체상해·해외출장자보험은 추가 전달사항에 직원 수, 평균연령, 사무직·현장직 비율, 현재 증권 만기일(해외는 국가·기간·업무)을 적어 주시면 빠르게 확인할 수 있습니다. 취급 상품은 보험회사마다 다릅니다.</div>
         </div>
         <div class="form-row">
           <label for="product">희망 상품명 (알고 계시면 기재)</label>
@@ -746,12 +746,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     'wc':          '근재 (국내·해외 근로자재해보장)',
     'property':    '화재/재물 (재산종합·패키지·일반화재)',
     'engineering': '기술 (건설공사·조립)',
-    'specialty':   '특종 (납치·행사·범죄·도난·채권보전)'
+    'specialty':   '특종 (납치·행사·범죄·도난·채권보전)',
+    'accident':    '제3보험 (단체상해·해외출장자·주재원·위험지역 상해)'
   };
 
   /* 상품명 → 자동 분류 추론 (category 미지정 시) */
   function guessCategory(productName) {
     var s = (productName || '').toLowerCase();
+    if (/단체상해|단체보험|출장|주재원|장기체류|위험지역|상해보험/.test(s)) return 'accident';
     if (/적하|cargo|해상|운송|marine|transit/.test(s)) return 'marine';
     if (/근재|wc|재해보장/.test(s)) return 'wc';
     if (/car|ear|건설공사|조립|기술/.test(s)) return 'engineering';
