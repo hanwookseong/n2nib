@@ -5897,3 +5897,16 @@ html body .ins-btn--p{ background:#A8581F !important; border-color:#A8581F !impo
   .gnb > ul:has(> li.gnb-third) > li > a { font-size: 0.75rem !important; }
 }
 /* ==== END N2N:GNB-THIRD-SECTOR ==== */
+
+/* ==== 언어 버튼 2개(中文 추가) — 좁은 PC 화면에서 상단 문구와 겹침 방지 (2026-12-31) ==== */
+@media (min-width:781px) and (max-width:1320px){
+  .trust-bar{ padding-right:130px !important; }
+  .trust-bar{ white-space:nowrap; overflow:hidden; }
+}
+@media (min-width:781px) and (max-width:1180px){
+  .trust-bar > .tb-item:last-of-type, .trust-bar > .tb-sep:nth-last-of-type(2){ display:none; }
+  html[lang="en"] .gnb-search-li{ display:none !important; }
+}
+@media (min-width:781px) and (max-width:1010px){
+  html[lang="en"] .gnb > ul > li > a, html[lang="zh-CN"] .gnb > ul > li > a{ font-size:13px !important; padding-left:7px !important; padding-right:7px !important; }
+}
