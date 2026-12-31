@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-05-02",
-  "total": 143,
+  "total": 144,
   "products": [
     {
       "slug": "engineering-car",
@@ -4183,6 +4183,30 @@
       ],
       "boost": [
         "법인 해외출장자보험"
+      ]
+    },
+    {
+      "slug": "travel-group",
+      "url": "products/travel-group.html",
+      "title": "단체여행자보험",
+      "category": "third-sector",
+      "category_label": "제3보험(상해·질병)",
+      "en_code": "GROUP TRAVEL",
+      "insurer": "",
+      "lead": "회사·학교·여행사가 참가자 명단으로 한 번에 가입하는 국내·해외 여행자보험.",
+      "meta_desc": "단체여행자보험은 회사·학교·여행사 등이 참가자 명단으로 한 번에 가입해 국내·해외 여행 중 상해를 보장하는 보험입니다. 기간별 상품 구분, 15세 미만 사망담보, 가입 서류를 정리했습니다.",
+      "keywords": [
+        "단체여행자보험",
+        "국내단체여행자보험",
+        "단체여행보험",
+        "여행자보험",
+        "워크숍보험",
+        "수학여행보험",
+        "여행사보험"
+      ],
+      "boost": [
+        "단체여행자보험",
+        "여행자보험"
       ]
     },
     {
