@@ -125,6 +125,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="mega-col">
       <h4 class="mega-h">시설·업종 배상</h4>
       <ul class="mega-list">
+        <li><a href="products/liability-electrical-contractor">전기공사업자 배상 <span class="d2-duty">의무</span></a></li>
         <li><a href="products/liability-welfare-facility">사회복지시설</a></li>
         <li><a href="products/liability-campsite">야영장 사고배상 <span class="d2-duty">의무</span></a></li>
         <li><a href="products/liability-youth-facility">청소년수련시설·활동 <span class="d2-duty">의무</span></a></li>
@@ -167,13 +168,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h4 class="mega-h">제3보험 · 단체보장</h4>
       <ul class="mega-list">
         <li><a href="products/accident-group">단체상해보험</a></li>
+        <li><a href="products/travel-group">단체여행자보험</a></li>
       </ul>
     </div>
     <div class="mega-col">
       <h4 class="mega-h">해외출장·파견</h4>
       <ul class="mega-list">
-        <li><a href="products/travel-business">법인 해외출장자보험</a></li>
-        <li><a href="products/travel-group">단체여행자보험</a></li>
+        <li><a href="products/travel-business">회사 해외출장보험</a></li>
         <li><a href="products/travel-expat">해외주재원·장기체류보험</a></li>
         <li><a href="products/accident-overseas-high-risk">전쟁·테러·위험지역 상해</a></li>
       </ul>
@@ -240,6 +241,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <ul class="mega-list">
         <li><a href="products/engineering-car">건설공사보험(CAR)</a></li>
         <li><a href="products/engineering-ear">조립보험(EAR)</a></li>
+        <li><a href="products/liability-electrical-contractor">전기공사업자 배상 <span class="d2-duty">의무</span></a></li>
         <li><a href="products/property-machinery-comprehensive">기관기계종합보험(CMI)</a></li>
         <li><a href="products/engineering-electronic-equipment">전자기기보험(EEI)</a></li>
         <li><a href="products/engineering-completed-works">완성토목(CECR)</a></li>
@@ -361,6 +363,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h3><span class="step-num">3</span>법정 의무가입 대상 여부</h3>
         <p class="step-q">아래 시설·기기·서비스를 운영하시나요? <span class="check-multi-note">(복수 선택 가능)</span></p>
         <div class="check-options" data-key="duty" data-multi="1">
+          <button type="button" class="check-option" data-value="electrical">전기공사 낙찰·도급</button>
           <button type="button" class="check-option" data-value="elevator">승강기(엘리베이터·에스컬레이터)</button>
           <button type="button" class="check-option" data-value="playground">어린이놀이시설</button>
           <button type="button" class="check-option" data-value="cargo">영업용 화물차</button>
@@ -428,7 +431,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <footer class="site-footer">
   <div class="container footer-top">
     <div><div class="footer-brand"><img class="logo-img" src="assets/logo-horizontal-dark.svg" alt="엔투엔보험중개 N2N Insurance Brokerage" width="200" height="50"></div>
-      <p class="footer-meta">대표 성한욱(손해보험중개사, ACIU 기업보험심사역)<br>
+      <p class="footer-meta">대표 성한욱(손해보험·제3보험중개사, ACIU 기업보험심사역)<br>
         <span class="meta-item">사업자등록번호&nbsp;611-23-02374</span><br>
         <span class="meta-item">금융감독원&nbsp;등록 보험중개사&nbsp;제2026-012201호</span><br>
         <span class="meta-item">주소&nbsp;서울특별시 서초구 방배로30길&nbsp;41</span><br>
@@ -466,7 +469,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   const state = { industry:null, ops:[], duty:[], size:null, concern:[] };
 
   // 추천 매핑 (slug, 이름, 우선순위, 추천 사유)
-  const PRODUCTS = ;
+  const PRODUCTS = {};
+  ((window.PRODUCTS_INDEX && window.PRODUCTS_INDEX.products) || []).forEach(p => { PRODUCTS[p.slug] = [p.title]; });
 
   function compute(){
     const score = {};
@@ -481,12 +485,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if (ind === 'construction') {
       add('engineering-car', 10, '건설업'); add('wc-domestic', 10, '건설업');
       add('liability-cgl', 8, '건설업'); add('liability-construction-equipment', 7, '건설업');
-      add('liability-products-completed-ops', 6, '건설업');
+      add('liability-products-completed-ops', 6, '건설업'); add('liability-electrical-contractor', 7, '전기공사');
     }
     if (ind === 'manufacturing') {
       add('liability-pl', 10, '제조'); add('property-fire', 10, '제조'); add('wc-domestic', 8, '제조');
       add('property-package', 8, '제조'); add('property-machinery-comprehensive', 7, '제조');
-      add('liability-recall', 5, '제조'); add('liability-environmental', 5, '제조');
+      add('liability-product-recall', 5, '제조'); add('liability-environmental', 5, '제조');
     }
     if (ind === 'logistics') {
       add('marine-cargo', 10, '물류'); add('liability-cargo', 10, '물류');
@@ -496,11 +500,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       add('liability-welfare-facility', 10, '요양시설'); add('liability-cgl', 8, '요양시설');
       add('wc-domestic', 7, '요양시설'); add('property-fire', 7, '요양시설');
     }
-    if (ind === 'sports-edu') 
+    if (ind === 'sports-edu') {
+      add('liability-cgl', 10, '체육·학원'); add('specialty-event', 8, '체육·학원');
+      add('liability-youth-facility', 6, '체육·학원'); add('property-fire', 6, '체육·학원');
+    }
     if (ind === 'it') {
       add('liability-cyber', 10, 'IT'); add('liability-privacy', 10, 'IT');
       add('liability-do', 8, 'IT'); add('liability-eo', 8, 'IT');
-      add('specialty-cyber-sme', 5, 'IT');
+      add('accident-group', 5, 'IT');
     }
     if (ind === 'retail') {
       add('liability-cgl', 10, '유통'); add('property-fire', 10, '유통');
@@ -518,17 +525,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     // 의무가입 대상 — 강제 추가
     state.duty.forEach(d => {
       if (d === 'none') return;
-      const slug = 'liability-' + (d === 'cargo' ? 'cargo' : d === 'pleasure-boat' ? 'pleasure-boat' : d);
-      const map = ;
+      const map = {
+        'electrical':'liability-electrical-contractor', 'cargo':'liability-cargo', 'vasp':'liability-virtual-asset',
+        'drone':'liability-drone', 'ev-charger':'liability-ev-charger', 'outdoor-ad':'liability-outdoor-ad',
+        'distributed-energy':'liability-distributed-energy'
+      };
       if (map[d]) add(map[d], 20, '⚖ 법정 의무');
     });
 
     // 운영 형태
-    if (state.ops.includes('employees')) add('wc-domestic', 8, '근로자 5인 이상');
+    if (state.ops.includes('employees')) { add('wc-domestic', 8, '근로자 5인 이상'); add('accident-group', 5, '근로자 5인 이상'); }
     if (state.ops.includes('building')) { add('property-fire', 5, '건물 소유'); add('liability-cgl', 5, '건물 소유'); }
     if (state.ops.includes('customers')) add('liability-cgl', 6, '대중 출입');
     if (state.ops.includes('data')) { add('liability-cyber', 7, '개인정보'); add('liability-privacy', 7, '개인정보'); }
-    if (state.ops.includes('export')) { add('marine-cargo', 6, '수출입'); add('wc-overseas', 4, '해외 파견'); }
+    if (state.ops.includes('export')) { add('marine-cargo', 6, '수출입'); add('travel-business', 4, '해외 출장'); add('wc-overseas', 4, '해외 파견'); }
 
     // 우려 영역
     if (state.concern.includes('fire')) { add('property-fire', 6, '화재 우려'); add('property-package', 5, '화재 우려'); }
@@ -544,7 +554,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if (state.size === 'large') { add('liability-do', 4, '대기업'); add('liability-environmental', 3, '대기업'); }
 
     // Sort & top 8
-    const sorted = Object.keys(score).sort((a, b) => score[b].weight - score[a].weight).slice(0, 8);
+    const sorted = Object.keys(score).filter(k => PRODUCTS[k]).sort((a, b) => score[b].weight - score[a].weight).slice(0, 8);
     return sorted.map(slug => ({ slug, ...score[slug], name: PRODUCTS[slug] ? PRODUCTS[slug][0] : slug }));
   }
 
@@ -590,6 +600,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           + r.name + '</a>';
         list.appendChild(li);
       });
+    }
+    const etc = { 'elevator':'승강기', 'playground':'어린이놀이시설', 'pleasure-boat':'유선·도선', 'outdoor-robot':'실외이동로봇' };
+    const etcSel = state.duty.filter(d => etc[d]).map(d => etc[d]);
+    if (etcSel.length) {
+      const li = document.createElement('li');
+      li.innerHTML = '<a href="duty"><span class="priority">의무</span>' + etcSel.join('·') + ' 의무보험 — 대상과 한도 확인</a>';
+      list.insertBefore(li, list.firstChild);
     }
     const meta = document.getElementById('rcResultMeta');
     const indMap = {
