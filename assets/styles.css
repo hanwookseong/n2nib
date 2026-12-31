@@ -5866,3 +5866,22 @@ html body .ins-btn--p{ background:#A8581F !important; border-color:#A8581F !impo
   .mobile-sticky-header .msh-search-btn { width: 32px; height: 30px; }
 }
 /* ==== END N2N-MOBILE-SEARCH ==== */
+
+/* ==== N2N:GNB-THIRD-SECTOR (2026-12-31) 제3보험 메뉴 추가 ==== */
+/* 모바일 아이콘: 순서가 아니라 링크 기준으로 지정 (국문 8개 메뉴) */
+@media (max-width: 780px) {
+  .gnb > ul:has(> li.gnb-third) > li > a[href$="#third-sector"]::before { content: '🧑‍🤝‍🧑' !important; }
+  .gnb > ul:has(> li.gnb-third) > li > a[href$="#property"]::before { content: '🏠' !important; }
+  .gnb > ul:has(> li.gnb-third) > li > a[href$="#engineering"]::before { content: '🔧' !important; }
+  .gnb > ul:has(> li.gnb-third) > li > a[href$="#specialty"]::before { content: '💎' !important; }
+  .gnb > ul:has(> li.gnb-third) > li > a[href$="about"]::before { content: '💬' !important; }
+}
+/* 메뉴 8개 + 검색 + 상담 버튼이 좁은 데스크톱에서 넘치지 않도록 */
+@media (min-width: 781px) and (max-width: 1360px) {
+  .gnb > ul:has(> li.gnb-third) { gap: 0.6rem; }
+  .gnb > ul:has(> li.gnb-third) .gnb-search input[type="search"] { width: 130px; }
+}
+@media (min-width: 781px) and (max-width: 1180px) {
+  .gnb > ul:has(> li.gnb-third) .gnb-search { display: none; }
+}
+/* ==== END N2N:GNB-THIRD-SECTOR ==== */
