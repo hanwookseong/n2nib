@@ -2,18 +2,17 @@
 (function () {
   // ───── i18n (경로 기반) — 국문 동작 보존 ─────
   var LANG = location.pathname.indexOf('/en/') === 0 ? 'en'
-           : location.pathname.indexOf('/ja/') === 0 ? 'ja' : 'ko';
-  /* L(ko, en, ja) — ja 未指定時は en にフォールバック（既存呼び出しと後方互換） */
-  function L(ko, en, ja) { return LANG === 'en' ? en : (LANG === 'ja' ? (ja === undefined ? en : ja) : ko); }
-  var BASE = LANG === 'en' ? '/en/' : (LANG === 'ja' ? '/ja/' : '/');
+           : location.pathname.indexOf('/zh/') === 0 ? 'zh' : 'ko';
+  /* L(ko, en, zh) — zh 미지정 시 en 으로 대체 */
+  function L(ko, en, zh) { return LANG === 'en' ? en : (LANG === 'zh' ? (zh === undefined ? en : zh) : ko); }
+  var BASE = LANG === 'en' ? '/en/' : (LANG === 'zh' ? '/zh/' : '/');
 
   // ───── 상담 채널 ─────
   //   KO : 카카오톡
   //   EN : 카카오톡 + WhatsApp
-  //   JA : 카카오톡 + LINE
+  //   ZH : 카카오톡 + WhatsApp
   // URL을 비우면 해당 버튼을 출력하지 않는다(끊긴 링크 방지).
   var N2N_KAKAO_URL    = 'https://pf.kakao.com/_xlxkxdTX/chat';
-  var N2N_LINE_URL     = 'https://lin.ee/90vMOrj';
   var N2N_WHATSAPP_URL = 'https://wa.me/821057556465';   // ★ 이 번호로 WhatsApp 가입되어 있어야 동작
 
   /* chatChannels(short) -> [{href,label,bg,fg,cls}, ...] (빈 배열 가능) */
@@ -21,16 +20,12 @@
     var list = [];
     if (N2N_KAKAO_URL) {
       list.push({ href: N2N_KAKAO_URL,
-                  label: short ? L('카톡상담', 'KakaoTalk', 'カカオトーク')
-                               : L('카카오톡 1:1 상담', 'KakaoTalk 1:1', 'カカオトーク 1:1'),
+                  label: short ? L('카톡상담', 'KakaoTalk', 'KakaoTalk')
+                               : L('카카오톡 1:1 상담', 'KakaoTalk 1:1', 'KakaoTalk 1:1'),
                   bg: '#FEE500', fg: '#3C1E1E', cls: 'fcc-kakao' });
     }
-    if (LANG === 'ja' && N2N_LINE_URL) {
-      list.push({ href: N2N_LINE_URL, label: short ? 'LINE' : 'LINEでご相談',
-                  bg: '#06C755', fg: '#ffffff', cls: 'fcc-line' });
-    }
-    if (LANG === 'en' && N2N_WHATSAPP_URL) {
-      list.push({ href: N2N_WHATSAPP_URL, label: short ? 'WhatsApp' : 'WhatsApp chat',
+    if ((LANG === 'en' || LANG === 'zh') && N2N_WHATSAPP_URL) {
+      list.push({ href: N2N_WHATSAPP_URL, label: short ? 'WhatsApp' : L('WhatsApp chat', 'WhatsApp chat', 'WhatsApp 咨询'),
                   bg: '#25D366', fg: '#ffffff', cls: 'fcc-whatsapp' });
     }
     return list;
@@ -155,8 +150,8 @@
     const trust = document.createElement('div');
     trust.className = 'footer-trust';
     trust.style.cssText = 'border-top:1px solid rgba(244,240,232,.15);margin-top:1.5rem;padding-top:1rem;font-size:.78rem;line-height:1.6;color:rgba(244,240,232,.7)';
-    trust.innerHTML = LANG === 'ja'
-      ? '\n  <div class="container">\n    <strong style="color:rgba(244,240,232,.85)">預金者保護</strong> 本サイトの損害保険商品は、韓国「預金者保護法」により1人あたり最高<strong>1億ウォン</strong>まで保護されます（契約者および保険料負担者が法人であるご契約は対象外です）。<br>\n    <strong style="color:rgba(244,240,232,.85)">保険詐欺の通報</strong> 金融監督院 \u260e1332 \u00b7 保険詐欺防止センター <a href="https://www.fss.or.kr/insec" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">www.fss.or.kr/insec</a><br>\n    <strong style="color:rgba(244,240,232,.85)">紛争調停</strong> 金融紛争調停委員会 \u260e1332 \u00b7 韓国消費者院 \u260e1372<br>\n    <span style="opacity:.75">本ページは保険商品のご案内であり、契約内容は約款・保険証券が優先します。保険料および引受けの可否は、各引受保険会社の引受審査を経て確定します。法令上の完全な表示事項は<a href="/" style="color:inherit;text-decoration:underline">韓国語ページ</a>をご覧ください。</span>\n  </div>\n'
+    trust.innerHTML = LANG === 'zh'
+      ? '\n  <div class="container">\n    <strong style="color:rgba(244,240,232,.85)">存款人保护</strong> 本网站的损害保险产品依据韩国《存款人保护法》，每人最高<strong>1亿韩元</strong>受到保护（投保人及保险费缴纳人为法人的合同除外）。<br>\n    <strong style="color:rgba(244,240,232,.85)">举报保险欺诈</strong> 金融监督院 \u260e1332<br>\n    <strong style="color:rgba(244,240,232,.85)">纠纷调解</strong> 金融纠纷调解委员会 \u260e1332 \u00b7 韩国消费者院 \u260e1372<br>\n    <span style="opacity:.75">本页为保险产品介绍，合同内容以条款及保单为准。</span>\n  </div>\n'
       : LANG === 'en'
       ? '\n  <div class="container">\n    <strong style="color:rgba(244,240,232,.85)">Depositor protection</strong> — non-life insurance products on this site are protected up to <strong>KRW 100 million</strong> per person under the Depositor Protection Act.<br>\n    <strong style="color:rgba(244,240,232,.85)">Insurance fraud</strong> Financial Supervisory Service \u260e1332 \u00b7 Fraud Prevention Center <a href="https://www.fss.or.kr/insec" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">www.fss.or.kr/insec</a><br>\n    <strong style="color:rgba(244,240,232,.85)">Disputes</strong> Financial Dispute Settlement Committee \u260e1332 \u00b7 Korea Consumer Agency \u260e1372<br>\n    <span style="opacity:.75">This is insurance promotional material; the policy wording and certificate prevail. Published under voluntary-compliance principles. Full statutory disclosures: <a href="/" style="color:inherit;text-decoration:underline">Korean page</a>.</span>\n  </div>\n'
       : '\n  <div class="container">\n    <strong style="color:rgba(244,240,232,.85)">예금자보호</strong> 본 사이트의 모든 손해보험 상품은 예금자보호법에 따라 1인당 최고 <strong>1억원</strong>까지 보호됩니다.<br>\n    <strong style="color:rgba(244,240,232,.85)">보험사기 신고</strong> 금융감독원 ☎1332 · 보험사기방지센터 <a href="https://www.fss.or.kr/insec" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">www.fss.or.kr/insec</a><br>\n    <strong style="color:rgba(244,240,232,.85)">분쟁조정</strong> 금융분쟁조정위원회 ☎1332 · 한국소비자원 ☎1372<br>\n    <span style="opacity:.75">본 광고는 보험상품 안내자료이며, 계약내용은 약관·증권이 우선합니다. 광고는 자율준수 원칙에 따라 게재되었습니다.</span>\n  </div>\n';
@@ -218,11 +213,11 @@
   var N2N_LANGS = {
     ko: { href: '/index.html',    label: 'KO', aria: '한국어로 보기' },
     en: { href: '/en/index.html', label: 'EN', aria: 'View in English' },
-    ja: { href: '/ja/index.html', label: 'JA', aria: '日本語で見る' }
+    zh: { href: '/zh/', label: '中文', aria: '查看中文页面' }
   };
   function n2nLangTarget(code) {
     var homeHref = N2N_LANGS[code].href;
-    var el = document.querySelector('link[rel="alternate"][hreflang="' + code + '"]');
+    var el = document.querySelector('link[rel="alternate"][hreflang="' + (code === 'zh' ? 'zh-CN' : code) + '"]');
     var href = el && el.getAttribute('href');
     if (!href) return homeHref;
     var probe = document.createElement('a');
@@ -231,8 +226,7 @@
     return href;
   }
   function n2nLangLinks(cls) {
-    /* 2026-12-06: JA 버튼 숨김(이용자 적음) — ja 페이지는 URL로 계속 접근 가능. 되돌리려면 && c !== 'ja' 삭제 */
-    return ['ko', 'en', 'ja'].filter(function (c) { return c !== LANG && c !== 'ja'; }).map(function (code) {
+    return ['ko', 'en', 'zh'].filter(function (c) { return c !== LANG; }).map(function (code) {
       var cfg = N2N_LANGS[code];
       return '<a class="' + cls + '" href="' + n2nLangTarget(code) + '" hreflang="' + code + '" lang="' + code + '" aria-label="' + cfg.aria + '">' + cfg.label + '</a>';
     }).join('');
@@ -249,13 +243,13 @@
     header.className = 'mobile-sticky-header';
     header.setAttribute('role', 'banner');
     header.innerHTML =
-      '<button type="button" class="msh-menu" aria-label="' + L('메뉴 열기','Open menu','メニューを開く') + '"><span></span></button>' +
+      '<button type="button" class="msh-menu" aria-label="' + L('메뉴 열기','Open menu','打开菜单') + '"><span></span></button>' +
       '<a class="msh-logo" href="' + homeHref + '" aria-label="N2N Insurance Brokerage home">' +
-        '<img src="' + logoSrc + '" alt="' + L('엔투엔보험중개','N2N Insurance Brokerage','N2N保険仲立人') + '">' +
+        '<img src="' + logoSrc + '" alt="' + L('엔투엔보험중개','N2N Insurance Brokerage','N2N保险经纪') + '">' +
       '</a>' +
       '<span class="msh-lang-group">' + n2nLangLinks('msh-lang') + '</span>' +
-      '<button type="button" class="msh-search-btn" aria-label="' + L('상품 검색','Search products','商品検索') + '" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="15.6" y1="15.6" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>' +
-      '<a class="msh-cta" href="' + consultHref + '">' + L('상담신청','Consult','ご相談') + '</a>';
+      '<button type="button" class="msh-search-btn" aria-label="' + L('상품 검색','Search products','搜索产品') + '" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="15.6" y1="15.6" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>' +
+      '<a class="msh-cta" href="' + consultHref + '">' + L('상담신청','Consult','咨询') + '</a>';
     document.body.insertBefore(header, document.body.firstChild);
     /* 2026-12-06: 모바일 상품 검색 — 아이콘 탭 → 검색창 → 검색 페이지(search?q=)로 이동 */
     var searchBar = document.createElement('form');
@@ -264,9 +258,11 @@
     searchBar.action = BASE + 'search';
     searchBar.method = 'get';
     searchBar.innerHTML =
-      '<input type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="' + L('상품·키워드 검색 (예: 의료배상, 적하)','Search products (e.g. cyber, cargo)','商品・キーワード検索') + '" aria-label="' + L('상품 검색','Search products','商品検索') + '">' +
-      '<button type="submit">' + L('검색','Search','検索') + '</button>';
+      '<input type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="' + L('상품·키워드 검색 (예: 의료배상, 적하)','Search products (e.g. cyber, cargo)','搜索产品') + '" aria-label="' + L('상품 검색','Search products','搜索产品') + '">' +
+      '<button type="submit">' + L('검색','Search','搜索') + '</button>';
     header.parentNode.insertBefore(searchBar, header.nextSibling);
+    /* 중국어판은 검색 페이지가 없어 검색 버튼을 넣지 않는다 */
+    if (LANG === 'zh') { var zb = header.querySelector('.msh-search-btn'); if (zb) zb.remove(); searchBar.remove(); }
     var searchBtn = header.querySelector('.msh-search-btn');
     if (searchBtn) {
       searchBtn.addEventListener('click', function (e) {
@@ -295,7 +291,7 @@
         // 햄버거 ↔ X 토글 + 본문 스크롤 락 (오픈 시 body 고정)
         document.body.classList.toggle('mobile-menu-open', !isOpen);
         newMenuBtn.classList.toggle('is-open', !isOpen);
-        newMenuBtn.setAttribute('aria-label', !isOpen ? '메뉴 닫기' : '메뉴 열기');
+        newMenuBtn.setAttribute('aria-label', !isOpen ? L('메뉴 닫기','Close menu','关闭菜单') : L('메뉴 열기','Open menu','打开菜单'));
         if (!isOpen) window.scrollTo({ top: 0, behavior: 'smooth' });
       });
     }
@@ -313,7 +309,7 @@
     li.style.cssText = 'list-style:none;padding:14px 20px 18px;display:flex;flex-direction:column;gap:10px;border-top:1px solid rgba(244,240,232,0.18);margin-top:8px';
     var chs = chatChannels(false);
     li.innerHTML =
-      '<a href="tel:+82-10-5755-6465" style="display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;background:transparent;border:1px solid rgba(244,240,232,0.6);border-radius:6px;color:#F4F0E8;text-decoration:none;font-weight:700">☎ ' + L('전화상담','Call','お電話') + ' +82-10-5755-6465</a>' +
+      '<a href="tel:+82-10-5755-6465" style="display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;background:transparent;border:1px solid rgba(244,240,232,0.6);border-radius:6px;color:#F4F0E8;text-decoration:none;font-weight:700">☎ ' + L('전화상담','Call','电话') + ' +82-10-5755-6465</a>' +
       chs.map(function(c){ return '<a href="' + c.href + '" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;background:' + c.bg + ';color:' + c.fg + ';border-radius:6px;text-decoration:none;font-weight:700">💬 ' + c.label + '</a>'; }).join('');
     gnbList.appendChild(li);
   }
@@ -344,13 +340,13 @@
       var LANGS = {
         ko: { href: '/index.html',    label: 'KO', aria: '한국어로 보기' },
         en: { href: '/en/index.html', label: 'EN', aria: 'View in English' },
-        ja: { href: '/ja/index.html', label: 'JA', aria: '日本語で見る' }
+        zh: { href: '/zh/', label: '中文', aria: '查看中文页面' }
       };
       /* 대응 언어판이 있으면 그 페이지로 이동. 근거는 해당 페이지가 이미 선언한
          <link rel="alternate" hreflang="xx"> — 대응본이 없는 페이지엔 태그가 없으므로
          자동으로 해당 언어 홈으로 폴백된다(하드코딩 목록 불필요, 404 위험 없음). */
       function langTarget(code, homeHref) {
-        var el = document.querySelector('link[rel="alternate"][hreflang="' + code + '"]');
+        var el = document.querySelector('link[rel="alternate"][hreflang="' + (code === 'zh' ? 'zh-CN' : code) + '"]');
         var href = el && el.getAttribute('href');
         if (!href) return homeHref;
         var probe = document.createElement('a');
@@ -358,8 +354,8 @@
         if (probe.pathname === location.pathname) return homeHref; /* 자기 자신이면 홈 */
         return href;
       }
-      ['ko', 'en', 'ja'].forEach(function (code, i) {
-        if (code === LANG || code === 'ja') return;  /* 2026-12-06: JA 숨김 */
+      ['ko', 'en', 'zh'].forEach(function (code, i) {
+        if (code === LANG) return;
         var cfg = LANGS[code];
         var langSw = document.createElement('a');
         langSw.className = 'gnb-lang-switch';
@@ -387,14 +383,14 @@
     var consultHref = BASE + 'consult.html';
     var section = document.createElement('section');
     section.className = 'footer-cta-cluster';
-    section.setAttribute('aria-label', L('빠른 상담 안내','Quick consultation','お問い合わせ'));
+    section.setAttribute('aria-label', L('빠른 상담 안내','Quick consultation','快速咨询'));
     var fccs = chatChannels(true);
     section.innerHTML =
       '<div class="fcc-inner">' +
-        '<h3>' + L('전문 보험중개사가 직접 상담합니다','A licensed insurance broker advises you directly','登録保険仲立人が直接ご相談を承ります') + '</h3>' +
-        '<p class="fcc-sub">' + L('ACIU 기업보험심사역 · AM Best A++~A 등급 7개 보험회사 약관 비교<br>평균 1영업일 회신','ACIU underwriter · compares the terms of 7 AM Best A++–A rated insurers<br>avg. 1 business-day reply','ACIU（企業保険引受審査士）· AM Best A++～A格付けの7社の約款を比較<br>平均1営業日でご回答') + '</p>' +
+        '<h3>' + L('전문 보험중개사가 직접 상담합니다','A licensed insurance broker advises you directly','登记保险经纪人直接为您解答') + '</h3>' +
+        '<p class="fcc-sub">' + L('ACIU 기업보험심사역 · AM Best A++~A 등급 7개 보험회사 약관 비교<br>평균 1영업일 회신','ACIU underwriter · compares the terms of 7 AM Best A++–A rated insurers<br>avg. 1 business-day reply','ACIU企业保险核保师 · 比较7家保险公司的条款<br>1~2个工作日内回复') + '</p>' +
         '<div class="fcc-buttons">' +
-          '<a class="fcc-primary" href="' + consultHref + '">' + L('✎ 상담신청','✎ Request consultation','✎ ご相談・お見積り') + '</a>' +
+          '<a class="fcc-primary" href="' + consultHref + '">' + L('✎ 상담신청','✎ Request consultation','✎ 咨询·询价') + '</a>' +
           '<a class="fcc-phone" href="tel:+82-10-5755-6465">☎ +82-10-5755-6465</a>' +
           fccs.map(function(c){ return '<a class="' + c.cls + '" href="' + c.href + '" target="_blank" rel="noopener" style="background:' + c.bg + ';color:' + c.fg + ' !important">💬 ' + c.label + '</a>'; }).join('') +
         '</div>' +
@@ -498,7 +494,7 @@ document.addEventListener('DOMContentLoaded', function() {
       // 클립보드 자동 복사 (mailto: 동작과 병행 — 메일앱 없는 PC 사용자도 주소 확보)
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(email).then(function(){
-          showToast('이메일 주소를 복사했습니다: ' + email);
+          showToast((location.pathname.indexOf('/zh/') === 0 ? '已复制邮箱地址：' : location.pathname.indexOf('/en/') === 0 ? 'Email address copied: ' : '이메일 주소를 복사했습니다: ') + email);
         }).catch(function(){});
       }
     });
@@ -519,12 +515,6 @@ document.addEventListener('DOMContentLoaded', function() {
   document.querySelectorAll('a[href*="pf.kakao.com"]').forEach(function(el){
     el.addEventListener('click', function(){
       window.dataLayer.push({event:'kakao_click'});
-    });
-  });
-  // 3-1. LINE 클릭 (일본어판)
-  document.querySelectorAll('a[href*="line.me"], a[href*="lin.ee"]').forEach(function(el){
-    el.addEventListener('click', function(){
-      window.dataLayer.push({event:'line_click'});
     });
   });
   // 3-2. WhatsApp 클릭 (영문판)

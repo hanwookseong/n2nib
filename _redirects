@@ -127,3 +127,9 @@
 /products/pet-facility-large-dog.html /guide-bailee-liability 301
 /products/pet-facility-registration /guide-bailee-liability 301
 /products/pet-facility-registration.html /guide-bailee-liability 301
+
+# 일본어판 종료 (2026-12-31) — 영문 대응 페이지로 연결
+/ja /en/ 301
+/ja/japan-desk /en/ 301
+/ja/japan-desk.html /en/ 301
+/ja/* /en/:splat 301
